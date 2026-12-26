@@ -1,0 +1,30 @@
+[
+  {
+    "ms": 0,
+    "kind": "letter"
+  },
+  {
+    "ms": 125,
+    "kind": "letter"
+  },
+  {
+    "ms": 269,
+    "kind": "space"
+  },
+  {
+    "ms": 398,
+    "kind": "letter"
+  },
+  {
+    "ms": 620,
+    "kind": "backspace"
+  },
+  {
+    "ms": 700,
+    "kind": "letter"
+  },
+  {
+    "ms": 988,
+    "kind": "other"
+  }
+]

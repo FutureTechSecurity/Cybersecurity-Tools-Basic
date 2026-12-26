@@ -1,0 +1,23 @@
+{
+  "events": 7,
+  "median_gap_ms": 136.5,
+  "corrections": 1,
+  "categories": [
+    {
+      "kind": "letter",
+      "count": 4
+    },
+    {
+      "kind": "space",
+      "count": 1
+    },
+    {
+      "kind": "backspace",
+      "count": 1
+    },
+    {
+      "kind": "other",
+      "count": 1
+    }
+  ]
+}
