@@ -1,0 +1,21 @@
+{
+  "listeners": 3,
+  "for_review": 1,
+  "inventory": [
+    {
+      "port": 5050,
+      "address": "127.0.0.1",
+      "binding": "loopback"
+    },
+    {
+      "port": 8080,
+      "address": "0.0.0.0",
+      "binding": "wildcard"
+    },
+    {
+      "port": 8090,
+      "address": "::1",
+      "binding": "loopback"
+    }
+  ]
+}
