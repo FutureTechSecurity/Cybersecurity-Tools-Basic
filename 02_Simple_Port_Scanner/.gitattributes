@@ -1,0 +1,6 @@
+* text=auto
+*.bin binary
+*.apk binary
+*.pcap binary
+*.png binary
+*.zip binary
