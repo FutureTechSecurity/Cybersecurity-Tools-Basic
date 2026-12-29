@@ -1,0 +1,9 @@
+test_demo_is_serializable (test_project.ProjectTests.test_demo_is_serializable) ... ok
+test_missing_input (test_project.ProjectTests.test_missing_input) ... ok
+test_project_behavior (test_project.ProjectTests.test_project_behavior) ... ok
+test_report_escapes_external_text (test_project.ProjectTests.test_report_escapes_external_text) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

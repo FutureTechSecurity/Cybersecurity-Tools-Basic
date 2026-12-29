@@ -1,0 +1,11 @@
+{
+  "length": 20,
+  "groups": [
+    "lower",
+    "upper",
+    "digits",
+    "symbols"
+  ],
+  "exclude": "0OIl1",
+  "count": 3
+}

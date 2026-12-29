@@ -1,0 +1,36 @@
+{
+  "generated": 3,
+  "values_saved": false,
+  "summary": [
+    {
+      "sample": 1,
+      "characters": 20,
+      "groups_present": [
+        "lower",
+        "upper",
+        "digits",
+        "symbols"
+      ]
+    },
+    {
+      "sample": 2,
+      "characters": 20,
+      "groups_present": [
+        "lower",
+        "upper",
+        "digits",
+        "symbols"
+      ]
+    },
+    {
+      "sample": 3,
+      "characters": 20,
+      "groups_present": [
+        "lower",
+        "upper",
+        "digits",
+        "symbols"
+      ]
+    }
+  ]
+}
