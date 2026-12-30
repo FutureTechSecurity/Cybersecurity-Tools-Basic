@@ -1,0 +1,8 @@
+{
+  "mode": "preview",
+  "destination": "student@files.example.test",
+  "port": 22,
+  "operation": "put",
+  "local": "test_data/hello.txt",
+  "remote": "inbox/hello.txt"
+}

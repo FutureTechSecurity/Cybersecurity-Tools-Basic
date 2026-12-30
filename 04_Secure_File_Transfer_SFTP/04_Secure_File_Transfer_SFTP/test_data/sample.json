@@ -1,0 +1,8 @@
+{
+  "host": "files.example.test",
+  "user": "student",
+  "direction": "put",
+  "local": "test_data/hello.txt",
+  "remote": "inbox/hello.txt",
+  "port": 22
+}
