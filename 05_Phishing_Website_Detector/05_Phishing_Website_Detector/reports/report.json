@@ -1,0 +1,38 @@
+{
+  "links": 4,
+  "review": 3,
+  "links_checked": [
+    {
+      "line": 1,
+      "host": "docs.example.test",
+      "review": false,
+      "signals": []
+    },
+    {
+      "line": 2,
+      "host": "192.0.2.12",
+      "review": true,
+      "signals": [
+        "Plain HTTP",
+        "Numeric host"
+      ]
+    },
+    {
+      "line": 3,
+      "host": "other.example.test",
+      "review": true,
+      "signals": [
+        "User information in address",
+        "Destination parameter"
+      ]
+    },
+    {
+      "line": 4,
+      "host": "xn--caf-dma.test",
+      "review": true,
+      "signals": [
+        "Internationalized name, verify spelling"
+      ]
+    }
+  ]
+}
