@@ -1,0 +1,16 @@
+{
+  "messages": 2,
+  "round_trip": true,
+  "mailbox": [
+    {
+      "message": 1,
+      "sender": "Asha",
+      "token_bytes": 164
+    },
+    {
+      "message": 2,
+      "sender": "Ravi",
+      "token_bytes": 164
+    }
+  ]
+}
